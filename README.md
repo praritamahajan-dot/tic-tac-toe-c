@@ -32,6 +32,8 @@ The game supports two players, handles invalid input properly, and determines th
 
 \- Simple and clean console interface
 
+\-- Option to replay the game after win or draw (board resets automatically)
+
 
 
 ---
@@ -74,9 +76,22 @@ gcc tic\_tac\_toe.c -o tic\_tac\_toe
 
 ./tic\_tac\_toe
 
-Note: Game output screenshots are available in the `screenshots` folder for reference.
+---
 
 
+## Screenshots
+
+### Game Start
+![Game Start](screenshots/start.png)
+
+### Mid Game
+![Mid Game](screenshots/mid_game.png)
+
+### Winning Screen
+![Winning Screen](screenshots/win.png)
+
+### Draw Screen
+![Draw Screen](screenshots/draw.png)
 
 
 
@@ -131,6 +146,7 @@ Through this project, I learned how to:
 Prarita Mahajan  
 
 BCA Student
+
 
 
 
